@@ -2,8 +2,10 @@
 
 An autonomous multi-agent simulation where two "Master" turtles compete to capture targets in a dynamically managed arena.
 
-<video src="arena_demo.mp4" controls="controls" style="max-width: 730px;">
-</video>
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/9ab60618-0838-4873-a82d-d36e373f1356" width="100%" controls></video>
+</div>
+
 
 ## 🚀 Key Features
 * **Referee State Machine:** Orchestrates a pre-game ritual where a referee turtle draws a center-line boundary and initializes competitors.
