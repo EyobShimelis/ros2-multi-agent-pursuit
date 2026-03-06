@@ -1,0 +1,19 @@
+<launch>
+    <node pkg="turtlesim" exec="turtlesim_node" name="turtlesim" />
+
+    <node pkg="multi_agent_pursuit" exec="turtle_spawner" name="turtle_spawner">
+        <param from="$(find-pkg-share my_robot_bringup_multi)/config/catch_turtle_config.yaml"/>
+    </node>
+
+    <node pkg="multi_agent_pursuit" exec="turtle_controller" name="left_controller">
+        <param name="turtle_name" value="master_left" />
+        <param name="x_min" value="0.0" />
+        <param name="x_max" value="5.5" />
+    </node>
+
+    <node pkg="multi_agent_pursuit" exec="turtle_controller" name="right_controller">
+        <param name="turtle_name" value="master_right"/>
+        <param name="x_min" value="5.5" />
+        <param name="x_max" value="11.0" />
+    </node>
+</launch>

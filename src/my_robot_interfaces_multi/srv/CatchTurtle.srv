@@ -1,0 +1,4 @@
+string turtle_name
+string catcher_name
+---
+bool success
